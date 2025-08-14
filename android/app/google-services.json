@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "638796392207",
+    "project_id": "fitness-nutrision",
+    "storage_bucket": "fitness-nutrision.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:638796392207:android:1a7fd6c481b656d486007a",
+        "android_client_info": {
+          "package_name": "com.example.fitness_nutrision_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4z0J73NU-JKA2YDTazEh55TYIafcHbqs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
